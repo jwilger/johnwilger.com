@@ -5,6 +5,10 @@ slug = "the-division-of-judgment"
 aliases = ["/blog/classify-the-decisions-before-you-automate-the-task/"]
 date = 2026-12-20
 
+[extra]
+cover = "/images/blog/the-division-of-judgment-cover.jpg"
+cover_alt = "A machinist inspects a brass bushing while a humanoid robot positions another in front of a lathe."
+
 [taxonomies]
 tags = ["ai", "leadership", "governance", "evals"]
 +++
