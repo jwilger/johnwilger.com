@@ -1,7 +1,8 @@
 +++
 title = "The Division of Judgment"
 description = "How we decide which parts of a job belong in ordinary software, which judgments an AI agent can make on its own, and which decisions need to come back to a person."
-slug = "classify-the-decisions-before-you-automate-the-task"
+slug = "the-division-of-judgment"
+aliases = ["/blog/classify-the-decisions-before-you-automate-the-task/"]
 date = 2026-12-20
 
 [taxonomies]
