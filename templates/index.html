@@ -3,7 +3,7 @@
 {% block title %}{{ config.title }} — Head of Engineering at 10kR{% endblock title %}
 
 {% block content %}
-{% set lead = get_page(path='blog/somebody-has-to-design-the-factory.md') %}
+{% set lead = get_page(path='blog/classify-the-decisions-before-you-automate-the-task.md') %}
 {% set archive = get_section(path='blog/_index.md') %}
 <div class="frame home">
   <header class="home-intro" aria-labelledby="home-name">
@@ -28,7 +28,7 @@
         <a class="read-action" href="{{ lead.permalink | safe }}" aria-label="Read the essay: {{ lead.title }}">Read the essay</a>
         <span>{{ lead.reading_time }} min read</span>
       </div>
-      <p>If the code changes after review, what does the review still prove? A lesson from manufacturing about where senior engineering judgment belongs.</p>
+      <p>{{ lead.description }}</p>
     </article>
   </section>
 
